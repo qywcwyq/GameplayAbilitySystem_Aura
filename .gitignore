@@ -1,15 +1,24 @@
-Binaries
-DerivedDataCache
-Intermediate
-Saved
-Build
-.vscode
-.vs
-*.VC.db
-*.opensdf
-*.opendb
-*.sdf
+# IDE
+.idea/
+.vs/
+*.DotSettings.user
 *.sln
 *.suo
-*.xcodeproj
-*.xcworkspace
+*.lnk
+
+# UE 生成目录
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# 编译产物
+*.exe
+*.dll
+*.pdb
+*.obj
+
+# 系统文件
+.DS_Store
+Thumbs.db

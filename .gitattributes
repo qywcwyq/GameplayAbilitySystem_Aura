@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# UE 二进制资产
+*.uasset binary
+*.umap binary
+*.uexp binary
+*.ubulk binary
+*.png binary
+*.jpg binary
+*.exe binary
+*.dll binary
+*.pdb binary
